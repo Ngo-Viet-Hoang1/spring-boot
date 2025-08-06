@@ -1,0 +1,22 @@
+/mvnw text eol=lf
+*.cmd text eol=crlf
+target/
+*.jar
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Others
+*.class
+*.jar
+*.war
+*.tmp
+*.swp
+*.bak
+
+# Secrets
+application-local.properties
+application-dev.properties
